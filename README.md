@@ -1,4 +1,4 @@
-<h1 align="center">👨‍💻 Oscar Farfán</h1>
+<h1 align="center">👨‍💻 Oscar Farfan</h1>
 <h3 align="center">Data Engineer | Ciberseguridad | Microsoft Power Platform | Automatización & IA</h3>
 
 <p align="center">
