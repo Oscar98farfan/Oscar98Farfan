@@ -1,100 +1,102 @@
-<h1 align="center">Oscar Farfán</h1>
-<h3 align="center">Data Engineer | Cybersecurity Enthusiast | Microsoft Power Platform & AI Solutions</h3>
+<h1 align="center">👨‍💻 Oscar Farfán</h1>
+<h3 align="center">Data Engineer | Ciberseguridad | Microsoft Power Platform | Automatización & IA</h3>
+
+<p align="center">
+Soluciones basadas en datos, automatización de procesos y desarrollo de aplicaciones empresariales
+</p>
 
 ---
 
-### 👨‍💻 Professional Profile
+### 🚀 Perfil Profesional
 
-Industrial Engineer specialized in **data analysis, process optimization and digital solution development**.  
-Focused on building **data-driven, automated and scalable solutions** using modern data tools, low-code platforms and cloud ecosystems.
+Ingeniero Industrial con experiencia en **análisis de datos, automatización de procesos y desarrollo de soluciones digitales para empresas**.
 
-I bridge the gap between **business needs and technology**, delivering solutions that combine **data engineering, automation, security and user-centered design**.
+Me especializo en crear soluciones que integran **datos, negocio y tecnología**, utilizando herramientas modernas como **Python, SQL, Power BI y Microsoft Power Platform**.
+
+Actualmente enfocado en evolucionar hacia **Data Engineering y Ciberseguridad**, desarrollando soluciones escalables, eficientes y seguras.
 
 ---
 
-### 🚀 Core Expertise
+### 🧠 Áreas de Especialización
 
 - 📊 **Data Engineering & Analytics**
-  - Data transformation and analysis (Python, SQL)
-  - Data modeling and business intelligence
-  - Dashboard development (Power BI, Plotly)
+  - Transformación y análisis de datos (Python, SQL)
+  - Modelado de datos y generación de insights
+  - Dashboards interactivos (Power BI, Plotly)
 
-- ☁️ **Microsoft Data Ecosystem**
-  - Power BI (DAX, data modeling, dashboards)
-  - Microsoft Fabric (data integration & analytics)
-  - Power Platform (Power Apps, Power Automate)
+- ☁️ **Ecosistema Microsoft**
+  - Power BI (DAX, modelado, visualización)
+  - Power Apps (desarrollo de aplicaciones)
+  - Power Automate (automatización de flujos)
+  - Microsoft Fabric (integración y análisis de datos)
 
-- ⚙️ **Automation & Low-Code Solutions**
-  - Business app development with AppSheet
-  - Workflow automation and process optimization
-  - Integration of data sources and business logic
+- ⚙️ **Automatización & Low-Code**
+  - Desarrollo de aplicaciones con AppSheet
+  - Optimización de procesos empresariales
+  - Integración de herramientas y flujos de trabajo
 
-- 🔐 **Cybersecurity (In Progress)**
-  - Interest in risk analysis, secure systems and data protection
-  - Continuous learning in cybersecurity practices
+- 🔐 **Ciberseguridad (En formación)**
+  - Fundamentos de seguridad informática
+  - Análisis de riesgos y protección de datos
+  - Buenas prácticas en sistemas y arquitectura
 
-- 🎨 **UI/UX & Frontend Design**
-  - Web development (HTML, CSS, JavaScript)
-  - Focus on clean, functional and user-friendly interfaces
-
----
-
-### 🧩 Featured Projects
-
-- 🚗 **Vehicle Market Intelligence (Web Scraping)**
-  - Automated data extraction from marketplaces
-  - Price estimation models and market analysis
-
-- 📦 **Inventory Management System (AppSheet)**
-  - Stock control, sales tracking and reporting for SMEs
-  - Process optimization through low-code solutions
-
-- 🅿️ **Parking Management System**
-  - Vehicle tracking, time calculation and automated billing
-  - Barcode-based workflow for efficiency
-
-- 🔄 **Business Process Automation**
-  - Workflow automation using Power Automate
-  - Data integration across tools and platforms
-
-- 📊 **Interactive Dashboards**
-  - Business insights using Power BI and Python (Plotly)
+- 🎨 **Desarrollo Web & Diseño**
+  - HTML, CSS, JavaScript
+  - Interfaces limpias, funcionales y orientadas al usuario
 
 ---
 
-### 🛠️ Tech Stack
+### 🧩 Proyectos Destacados
 
-**Data & Engineering**
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
-</p>
+- 🚗 **Análisis de Mercado de Vehículos (Web Scraping)**
+  - Extracción de datos desde marketplaces
+  - Modelos de estimación de precios
+  - Análisis de tendencias del mercado
 
-**Microsoft Ecosystem**
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="40"/>
-<img src="https://img.icons8.com/color/48/power-bi.png" width="40"/>
-<img src="https://img.icons8.com/color/48/microsoft.png" width="40"/>
-</p>
+- 📦 **Sistema de Inventarios (AppSheet)**
+  - Control de stock, ventas y compras
+  - Solución para pequeñas empresas
 
+- 🅿️ **Sistema de Parqueadero**
+  - Control de ingreso de vehículos
+  - Cálculo automático de tiempo y cobro
+  - Integración con códigos de barras
 
-**Development & Design**
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-</p>
+- 🔄 **Automatización de Procesos**
+  - Flujos con Power Automate
+  - Integración de datos y procesos empresariales
 
-**Tools & Platforms**
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-<img src="https://img.icons8.com/color/48/google-sheets.png" width="40"/>
-</p>
+- 📊 **Dashboards Interactivos**
+  - Visualización de datos con Power BI y Python
+
 ---
 
-### 📈 GitHub Analytics
+### 🛠️ Tecnologías
+
+#### 📊 Data & Engineering
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+#### ☁️ Ecosistema Microsoft
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+
+#### ⚙️ Desarrollo & Automatización
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![AppSheet](https://img.shields.io/badge/AppSheet-34A853?style=for-the-badge&logo=google&logoColor=white)
+
+#### 🧰 Herramientas
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Automatización](https://img.shields.io/badge/Automatización-Workflow-blue?style=for-the-badge)
+
+---
+
+### 📊 Actividad en GitHub
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=oscar98farfan&show_icons=true" />
@@ -104,24 +106,29 @@ I bridge the gap between **business needs and technology**, delivering solutions
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oscar98farfan&layout=compact" />
 </p>
 
----
-
-### 📚 Currently Learning
-
-- Data Engineering pipelines (ETL / ELT)
-- Cloud & Microsoft Fabric ecosystem
-- Cybersecurity fundamentals and risk management
-- Advanced SQL and scalable data architectures
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=oscar98farfan" />
+</p>
 
 ---
 
-### 📫 Contact
+### 📚 Actualmente Aprendiendo
+
+- Data Engineering (ETL / ELT)
+- Arquitectura de datos
+- Microsoft Fabric avanzado
+- Ciberseguridad y gestión de riesgos
+- SQL avanzado
+
+---
+
+### 📫 Contacto
 
 - 📧 Email: **tuemail@correo.com**
-- 🌐 Portfolio: (Coming soon)
+- 🌐 Portafolio: Próximamente
 
 ---
 
-### ⚡ Value Proposition
+### ⚡ Propuesta de Valor
 
-I design and build solutions that integrate **data, automation and business processes**, leveraging tools like **Power Platform, Python and BI systems**, while evolving towards **secure and scalable data architectures**.
+Desarrollo soluciones que integran **datos, automatización y procesos de negocio**, utilizando tecnologías modernas para generar **impacto real, eficiencia operativa y toma de decisiones basada en datos**.
